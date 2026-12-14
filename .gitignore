@@ -1,0 +1,10 @@
+appsettings.json
+appsettings.example.json
+appsettings.Development.json
+launchSettings.json
+.vs
+bin
+obj
+.config
+Properties/PublishProfiles
+Templates/chrome-win64

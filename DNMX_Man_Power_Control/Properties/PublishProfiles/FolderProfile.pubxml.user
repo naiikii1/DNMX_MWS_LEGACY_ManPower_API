@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- https://go.microsoft.com/fwlink/?LinkID=208121. -->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>C:\Users\mxjcebal\Desktop\modulos\DX ManPower API\DNMX_Man_Power_Control</_PublishTargetUrl>
+    <History>True|2026-10-05T17:46:48.2713712Z||;True|2026-10-05T11:45:35.5953112-06:00||;True|2026-09-28T13:53:14.0857796-06:00||;True|2026-09-28T13:52:55.6077026-06:00||;True|2026-09-28T13:26:31.6133351-06:00||;</History>
+    <LastFailureDetails />
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+  </PropertyGroup>
+  <ItemGroup>
+    <DestinationConnectionStrings Include="dbRI">
+      <Value>Server=10.72.112.146%3b Database=mws_qrcode_new%3bencrypt=false%3b User Id=mxjcebal%3b Password=Densosilao2022#%3b MultipleActiveResultSets=True%3b</Value>
+    </DestinationConnectionStrings>
+  </ItemGroup>
+</Project>
